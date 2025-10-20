@@ -1,5 +1,8 @@
 {
   "tasks": {
-    "test": "deno run test.js"
-  }
+    "dev": "deno run test.js",
+    "test": "deno run ./bundles/test.js",
+    "bundle": "deno bundle -o bundle.js --outdir bundles --inline-imports=true test.js"
+  },
+  "nodeModulesDir": "auto"
 }

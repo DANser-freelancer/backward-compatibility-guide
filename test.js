@@ -1,7 +1,5 @@
-// import * as API from './rename-or-replace.js';
-// import { Able } from './rename-or-replace.js';
-import * as API from './move.js';
-import { Able } from './move.js';
+import * as API from './version/1.js';
+import { Able } from './version/1.js';
 const { log } = console;
 
 log(API);

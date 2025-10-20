@@ -1,0 +1,18 @@
+{
+  "name": "@danscode/guide-to-backward-compatibility-of-apis--src",
+  "version": "1.0.0",
+  "description": "",
+  "license": "BSD-3-Clause",
+  "author": "[Dan](https://github.com/DANser-freelancer) dans.channels.contact@gmail.com",
+  "type": "module",
+  "main": "./version/1.js",
+  "files": [
+    "./version/1.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DANser-freelancer/backward-compatibility-guide.git"
+  }
+}
